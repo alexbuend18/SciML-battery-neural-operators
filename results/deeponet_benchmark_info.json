@@ -1,0 +1,12 @@
+{
+    "device": "cpu",
+    "cpu_threads": 2,
+    "processor": "x86_64",
+    "torch_version": "2.14.1+cpu",
+    "warmup_iterations": 50,
+    "timing_repetitions": 500,
+    "batch_size": 100,
+    "dataset_sha256": "352d5d973da5f6525e469c50b4638ccd17de9a1c229797d116e2648884a2a82d",
+    "pybamm_reference": "saved dataset generation runtimes",
+    "timing_scope": "normalized tensor forward pass"
+}

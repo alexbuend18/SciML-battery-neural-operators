@@ -1,0 +1,7 @@
+{
+    "best_epoch": 11,
+    "epochs_completed": 61,
+    "initial_val_rmse_mV": 2.99590283227668,
+    "best_val_rmse_mV": 2.799630970329611,
+    "training_time_s": 1.1128502530000333
+}

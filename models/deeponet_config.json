@@ -1,0 +1,21 @@
+{
+    "architecture": {
+        "n_sensors": 128,
+        "hidden_dim": 128,
+        "latent_dim": 64
+    },
+    "training": {
+        "seed": 42,
+        "epochs": 500,
+        "batch_size": 32,
+        "learning_rate": 0.001,
+        "scheduler_patience": 20,
+        "scheduler_factor": 0.5,
+        "early_stopping_patience": 80,
+        "min_delta": 1e-07,
+        "checkpoint_frequency": 10,
+        "optimizer": "Adam",
+        "loss": "MSE"
+    },
+    "dataset_sha256": "352d5d973da5f6525e469c50b4638ccd17de9a1c229797d116e2648884a2a82d"
+}

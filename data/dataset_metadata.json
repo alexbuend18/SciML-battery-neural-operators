@@ -1,0 +1,46 @@
+{
+    "dataset_name": "SPM Battery Operator Dataset",
+    "dataset_version": "1.0",
+    "dataset_file": "battery_dataset.npz",
+    "dataset_sha256": "352d5d973da5f6525e469c50b4638ccd17de9a1c229797d116e2648884a2a82d",
+    "physical_model": "SPM",
+    "parameter_set": "Chen2020",
+    "initial_soc": 0.8,
+    "temperature_K": 298.15,
+    "nominal_capacity_Ah": 5.0,
+    "n_samples": 1100,
+    "n_time_points": 128,
+    "duration_s": 1800.0,
+    "n_train": 800,
+    "n_validation": 100,
+    "n_test": 100,
+    "n_ood": 100,
+    "profile_distribution": {
+        "constant": 250,
+        "step": 250,
+        "sinusoidal": 250,
+        "random_dynamic": 250,
+        "pulsed": 100
+    },
+    "current_range_A": [
+        0.001327942333532306,
+        4.9999426428969524
+    ],
+    "voltage_range_V": [
+        3.4335675985279805,
+        4.042042692346272
+    ],
+    "mean_solver_runtime_s": 0.2546314265045521,
+    "median_solver_runtime_s": 0.22583047799980704,
+    "total_solver_runtime_s": 280.0945691550073,
+    "dataset_seed": 142,
+    "split_seed": 242,
+    "config_hash": "14eb52b9d7c239de4d7066b3ab3f2b41693399a59779ec752555fe8ed7a329cf",
+    "normalization_file": "normalization.json",
+    "software": {
+        "python": "3.13.18",
+        "pybamm": "26.12.0.0",
+        "numpy": "2.4.6",
+        "torch": "2.14.1+cpu"
+    }
+}

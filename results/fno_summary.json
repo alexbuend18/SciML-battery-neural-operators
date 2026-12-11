@@ -1,0 +1,18 @@
+{
+    "n_parameters": 139745,
+    "best_epoch": 500,
+    "training_time_s": 218.6,
+    "validation_rmse_mV": 0.608,
+    "test_rmse_mV": 0.596,
+    "ood_rmse_mV": 3.308,
+    "transfer_rmse_mV": {
+        "0": 3.231,
+        "5": 3.005,
+        "10": 2.96,
+        "20": 2.684,
+        "40": 2.375
+    },
+    "single_trajectory_ms": 11.541,
+    "small_fno_test_rmse_mV": 0.694,
+    "small_fno_ood_rmse_mV": 3.294
+}

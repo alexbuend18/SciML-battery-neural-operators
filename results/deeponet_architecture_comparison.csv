@@ -1,0 +1,3 @@
+model,parameters,validation_rmse_mV,training_time_s
+Standard DeepONet,66305,14.71224717005222,73.375948978
+Fourier DeepONet,70401,4.845720520740079,76.56235153800003

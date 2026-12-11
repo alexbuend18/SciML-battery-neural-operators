@@ -1,0 +1,13 @@
+{
+    "epochs_completed": 500,
+    "best_epoch": 500,
+    "best_validation_mse": 3.009049076354131e-05,
+    "best_validation_rmse_mV": 0.6077488355187978,
+    "training_time_s": 218.56022621799997,
+    "n_parameters": 139745,
+    "dataset_sha256": "352d5d973da5f6525e469c50b4638ccd17de9a1c229797d116e2648884a2a82d",
+    "run_hash": "942d5150f74ea8649aecc95d3c12f69330fb964acef457fd3fe7935a5d6faa54",
+    "device": "cpu",
+    "torch_version": "2.15.0+cu132",
+    "python_version": "3.13.18"
+}
