@@ -2,7 +2,7 @@
 
 **CEE 292 — Scientific Machine Learning, final project**
 
-Anis Turki ; Alexandre Buendia
+Authors: Anis Turki ; Alexandre Buendia
 
 We train neural operators that replace a physics-based battery simulator. Given an applied discharge current profile I(t), the operator predicts the terminal voltage V(t) of a lithium-ion cell, about 20 to 800 times faster than the PyBaMM solver it learns from. We compare three architectures on the same data: a **standard DeepONet**, a **Fourier-feature DeepONet**, and a **Fourier Neural Operator (FNO)**.
 
